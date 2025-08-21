@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ticket Booking Form</title>
+</head>
+<body>
+    <h2>Book Your Ticket</h2>
+
+    <form action="/book" method="post">
+        <label>Passenger Name:</label><br>
+        <input type="text" name="passengerName" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>Source Station:</label><br>
+        <input type="text" name="sourceStation" required><br><br>
+
+        <label>Destination Station:</label><br>
+        <input type="text" name="destStation" required><br><br>
+
+        <label>Booking Date:</label><br>
+        <input type="date" name="bookingDate" required><br><br>
+
+        <input type="submit" value="Book Ticket">
+    </form>
+</body>
+</html>
